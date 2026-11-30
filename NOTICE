@@ -1,0 +1,6 @@
+Device Support Checker includes theme resources ported from mitschud/DirtyFrag
+(https://github.com/mitschud/DirtyFrag), licensed under GNU General Public License v2.0.
+See the LICENSE file for the full GPL-2.0 text.
+
+The bundled Inter variable font (rsms/inter v4.1) is licensed under the
+SIL Open Font License 1.1.
