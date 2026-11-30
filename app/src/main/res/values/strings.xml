@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Galaxy Support Checker</string>
+    <string name="checking">Checking…</string>
+    <string name="check">Check device</string>
+    <string name="copy">Copy report</string>
+    <string name="clear">Clear log</string>
+    <string name="log_label">Log</string>
+    <string name="matches_label">Community matches</string>
+    <string name="disclaimer">Uses root (Magisk, KernelSU, KernelSU Next or APatch) to read device identifiers and compare them with community support requests in Root-My-Galaxy. A match means someone requested support; it does not confirm the exploit works on your firmware.</string>
+</resources>
